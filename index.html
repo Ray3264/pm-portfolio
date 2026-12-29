@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Булат — Junior Project Manager</title>
+<meta name="description" content="Учебные проекты Булата в Университете Иннополис. Координация команды, планирование спринтов и оценка трудозатрат.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="mark.svg"><script defer src="app.js"></script></head>
+<body id="top">
+<header class="wrap"><a class="brand" href="#top"><img src="mark.svg" width="36" height="36" alt=""><span data-en="Bulat">Булат</span></a>
+<nav><a href="#work" data-en="Projects">Проекты</a><a href="#about" data-en="About">Обо мне</a><a href="#contact" data-en="Contact">Контакты</a></nav>
+<button id="lang" aria-label="Switch to English">EN</button></header>
+<main>
+<div class="hero wrap"><div><div class="label status" data-en="Open to remote work">Ищу удалённую работу</div>
+<h1>Junior Project <br>Manager<span>.</span></h1>
+<p data-en="I’m Bulat, a student at Innopolis University. I coordinated a team of four and estimated work for game prototypes. For my university practicum, I built a live quiz backend as part of a VK Education course.">Я Булат, студент Университета Иннополис. Координировал команду из четырёх человек и оценивал трудозатраты на игровые прототипы. В рамках учебной практики на курсе VK Education разработал серверную часть сервиса для квизов.</p>
+<div class="links"><a class="cta" href="#work"><span data-en="Explore projects">Смотреть проекты</span> ↓</a><a class="cv" download href="Bulat-PM-ru.pdf" data-en="Download CV · PDF ↓">Скачать резюме · PDF ↓</a></div></div>
+<img class="heroart" src="layers.svg" alt=""></div>
+<section id="work" class="wrap"><div class="heading"><h2 data-en="Selected projects">Избранные проекты</h2><small data-en="03 / COURSEWORK">03 / УЧЕБНЫЕ ПРОЕКТЫ</small></div>
+<article><div><small data-en="01 / TEAM COORDINATION">01 / КООРДИНАЦИЯ КОМАНДЫ</small>
+<h3>project_name/</h3>
+<p data-en="A puzzle prototype where players use cards to change object properties. I was the lead game designer and team coordinator.">Прототип игры, в которой карты меняют свойства объектов. Я совмещал роли ведущего геймдизайнера и координатора.</p>
+<h4 data-en="Setting priorities">Как я выбирал приоритеты</h4>
+<p data-en="We started with different ideas about the game. I took over coordination, documented the core loop and proposed deferring mechanics that put the next demo at risk.">В начале у нас расходились представления об игре. Я взял на себя координацию, описал основной игровой цикл и предлагал откладывать механики, которые мешали подготовиться к следующему показу.</p>
+<a href="https://localt0aster.itch.io/project-name" data-en="View prototype on itch.io ↗">Прототип на itch.io ↗</a></div>
+<div class="board"><div class="label" data-en="6 months · 4 team members">6 месяцев · 4 участника</div>
+<h4 data-en="A week on the project">Неделя на проекте</h4>
+<ol><li><b data-en="Monday demo">Показ в понедельник</b><span data-en="We showed the latest build to our instructor.">Показывали преподавателю текущую сборку.</span></li>
+<li><b data-en="Sprint planning">Планирование спринта</b><span data-en="I brought the team together to choose the next goal and assign tasks.">Я собирал команду, мы выбирали цель и распределяли задачи.</span></li>
+<li><b data-en="Preparing the build">Подготовка сборки</b><span data-en="I tracked progress and took on extra documentation when teammates ran short of time.">Я следил за сроками и брал на себя часть документации, когда коллеги не успевали.</span></li></ol></div><div class="shots"><button><img src="cards0.png" alt="project_name/ · 1/2"></button><button><img src="cards1.png" alt="project_name/ · 2/2"></button></div></article>
+<article><div><small data-en="02 / WORKLOAD ESTIMATION">02 / ОЦЕНКА ТРУДОЗАТРАТ</small>
+<h3 data-en="Pickup Point">ПВЗ</h3>
+<p data-en="For a university placement I estimated the effort behind 13 features in a pickup point simulator. I used Google Sheets and AI assistance to break work down by discipline and priority.">Для учебной практики я оценил объём работы над 13 функциями симулятора пункта выдачи заказов. В Google Sheets с помощью ИИ разбил работу по направлениям и приоритетам.</p>
+<h4 data-en="What could we defer?">Что можно отложить?</h4>
+<p data-en="The seven essentials include the scanner and warehouse controls. Deferring room customization and fortifications alone removes 28 person-hours from the estimate.">В семь обязательных функций вошли сканер и управление складом. Если отложить только оформление комнаты и укрепление ПВЗ, плановая нагрузка уменьшится на 28 человеко-часов.</p>
+<div class="links"><a href="https://docs.google.com/spreadsheets/d/1tFRq54DCqCvcdbeh6bqdOg4QzdqHZ6ugTqUy848ByBg/edit" data-en="Source estimate ↗">Исходная смета ↗</a><a href="https://ray326sq.itch.io/pvz-game" data-en="Prototype ↗">Прототип ↗</a></div></div>
+<div class="board dark"><div class="label" data-en="Compare scope · person-hours">Сравнение объёма · чел.-ч</div>
+<div id="options"><button>Must</button><button>+ Should</button><button aria-pressed="true" data-en="Full scope">Все функции</button></div>
+<div id="total" aria-live="polite"></div><div id="chart"></div>
+<p class="note" data-en="Estimates only. The bars use the same scale for all three scenarios.">Плановые оценки. Шкала одинакова для всех трёх вариантов.</p></div><div class="shots"><button><img src="pvz0.jpg" alt="PVZ · 1/3"></button><button><img src="pvz1.jpg" alt="PVZ · 2/3"></button><button><img src="pvz2.jpg" alt="PVZ · 3/3"></button></div></article><article id="quiz">
+<div>
+<small data-en="03 / UNIVERSITY PRACTICUM · JULY 2026">03 / УЧЕБНАЯ ПРАКТИКА · ИЮЛЬ 2026</small>
+<h3>Quiz MVP</h3>
+<p data-en="I completed this individual VK Education assignment in one evening, using Cursor throughout. The course brief called for a live quiz where a host runs the session and players join with a room code.">Индивидуальный проект на курсе VK Education. По готовому ТЗ нужно было организовать онлайн-квиз, в котором ведущий управляет игрой, а участники подключаются по коду. Выполнил задание за один вечер, используя ИИ в Cursor на всех этапах.</p>
+<h4 data-en="From brief to test case">От требований к проверке</h4>
+<p data-en="The Figma prototype covers 11 screen groups for two roles. The repository contains server code and three automated test scripts. One rule connects both roles. The host must reveal the answer before the server allows the next question.">В прототипе Figma показаны 11 групп экранов для двух ролей. В репозитории доступны серверный код и три сценария автоматической проверки. Одно из правил связывает действия обеих сторон. Сервер разрешает перейти к следующему вопросу только после того, как ведущий покажет участникам правильный ответ.</p>
+<h4 data-en="How to verify the result">Как проверить результат</h4>
+<p data-en="The automated scenario simulates two correct answers. It checks that the final leaderboard includes a winner and that the player scores 200 points.">Автоматический тест имитирует два правильных ответа. В итоговой таблице должен быть хотя бы один победитель, а у игрока — 200 баллов.</p>
+<div class="links"><a href="https://hut-pine-78476262.figma.site/" data-en="Figma prototype ↗">Прототип в Figma ↗</a>
+<a href="https://github.com/Ray3264/vk_project/blob/main/DESIGN.md" data-en="Screen map ↗">Карта экранов ↗</a>
+<a href="https://github.com/Ray3264/vk_project/blob/main/REPORT.md" data-en="Report ↗">Отчёт ↗</a>
+<a href="https://github.com/Ray3264/vk_project/blob/main/backend/scripts/smoke-quiz-flow.ts" data-en="Test on GitHub ↗">Тест на GitHub ↗</a></div>
+</div>
+<div class="board flow"><div class="label" data-en="Interactive session diagram">Интерактивная схема сессии</div>
+<h4 data-en="One quiz, two roles">Один квиз, две роли</h4>
+<div class="steps">
+<button aria-pressed="true" data-en="Lobby">Вход</button>
+<button aria-pressed="false" data-en="Question">Вопрос</button>
+<button aria-pressed="false" data-en="Reveal">Разбор</button>
+<button aria-pressed="false" data-en="Results">Итоги</button>
+</div>
+<div aria-live="polite">
+<div class="phase"><b data-en="Host">Ведущий</b><p data-en="Creates the quiz and shares a room code.">Создаёт квиз и сообщает код комнаты.</p><b data-en="Player">Участник</b><p data-en="Enters a name and room code, then waits for the start.">Вводит имя и код комнаты, ждёт начала игры.</p></div>
+<div class="phase" hidden><b data-en="Host">Ведущий</b><p data-en="Starts the round. The server opens a timed answer window.">Запускает раунд. Сервер открывает приём ответов на заданное время.</p><b data-en="Player">Участник</b><p data-en="Selects one or more options. The server rejects late answers.">Выбирает один или несколько вариантов. После окончания таймера сервер отклоняет ответ.</p></div>
+<div class="phase" hidden><b data-en="Host">Ведущий</b><p data-en="Reveals the correct answer. The server blocks the next question until this happens.">Показывает правильный ответ. До этого сервер не разрешает перейти к следующему вопросу.</p><b data-en="Player">Участник</b><p data-en="Sees the correct answer once submissions close.">Видит правильный вариант после завершения приёма ответов.</p></div>
+<div class="phase" hidden><b data-en="Host">Ведущий</b><p data-en="Reviews the winner and average score after the last question.">После последнего вопроса смотрит, кто победил и каков средний балл.</p><b data-en="Player">Участник</b><p data-en="Checks the leaderboard and reviews answers in the session history.">Смотрит таблицу лидеров и разбирает свои ответы в истории игр.</p></div>
+</div>
+<a href="https://github.com/Ray3264/vk_project" data-en="Backend and documentation ↗">Серверная часть и документация ↗</a>
+</div></article></section>
+<section class="wrap" id="more"><div class="heading"><h2 data-en="More projects">Другие проекты</h2><small>08 / PROJECTS</small></div><div class="catalog">
+<div><h4><a href="https://github.com/Ray3264/AdvTecCom_project">Technical Communication ↗</a></h4><p data-en="A documentation site built with MkDocs for a technical writing course.">Сайт документации на MkDocs для курса технического письма.</p></div>
+<div><h4><a href="https://github.com/Ray3264/DevOps-Core-Course">DevOps Core Course ↗</a></h4><p data-en="DevOps coursework and lab exercises.">Материалы курса и лабораторные работы по DevOps.</p></div>
+<div><h4><a href="https://github.com/Ray3264/FlashlightPlugin">Flashlight Plugin ↗</a></h4><p data-en="A shader plugin for Unreal Engine.">Шейдерный плагин для Unreal Engine.</p></div>
+<div><h4><a href="https://github.com/Ray3264/I2GD_project">FPS · Unity ↗</a></h4><p data-en="A first-person shooter prototype built in Unity.">Учебный прототип шутера от первого лица.</p></div>
+<div><h4><a href="https://github.com/evolutionleo/Capstone-2025">Light Lethargy ↗</a></h4><p data-en="A team-built 2D puzzle platformer. My contribution was game art only.">Командный 2D-платформер с головоломками. Мой вклад — только игровая графика.</p></div>
+<div><h4><a href="https://github.com/FaritSharafutdinov/OptiTrade">OptiTrade ↗</a></h4><p data-en="Worked on the logic and parameters of a reinforcement learning agent for market data analysis.">Работал с логикой и параметрами агента обучения с подкреплением для анализа рыночных данных.</p></div>
+<div><h4><a href="https://github.com/scrii/gp-flappy-bird">Flappy Bird AI ↗</a></h4><p data-en="Designed the fitness function and implemented a genetic programming algorithm for game agents.">Разработал функцию оценки игровых агентов и реализовал алгоритм генетического программирования.</p></div>
+<div><h4>Mountain Digger</h4><p data-en="Modelled a cooperative game economy in Google Sheets and analysed how changing parameters affected progression.">Моделировал экономику кооперативной игры в Google Sheets и проверял, как параметры влияют на прогрессию.</p></div>
+</div></section><section class="wrap" id="about"><div class="heading"><h2 data-en="About me">Обо мне</h2></div>
+<article><div><h4 data-en="Innopolis University · 2027">Университет Иннополис · 2027</h4>
+<p data-en="I'm studying Computer Science and Engineering in English. I've written technical documentation in English and programmed in Python, Java and C#.">Учусь на бакалавриате по направлению «Информатика и вычислительная техника». Обучение проходит на английском. Писал документацию на английском и программировал на Python, Java и C#.</p>
+<a href="https://drive.google.com/drive/folders/12EHhVUxR8tafn700FyeAiaFhqZ4YxEU1" data-en="Project files and reports ↗">Материалы проектов и отчёты ↗</a></div>
+<div><h4 data-en="Tools">Инструменты</h4><p>Jira · Notion · GitHub · Figma · Google Sheets · Cursor</p>
+<p class="ai" data-en="I use AI most days to plan work and draft documentation. For Pickup Point, it helped me estimate effort by discipline. For Quiz MVP, I used Cursor to write server code, tests and documentation.">Почти каждый день использую ИИ для планирования и подготовки документации. В ПВЗ с его помощью оценивал трудозатраты по направлениям, а в Quiz MVP использовал Cursor для разработки серверной части, тестов и документации.</p>
+<button class="print" onclick="window.print()" data-en="Print portfolio / PDF ↓">Печать портфолио / PDF ↓</button></div></article></section></main>
+<footer id="contact"><div class="wrap"><small data-en="CONTACT">КОНТАКТЫ</small><h2 data-en="Let’s talk">Обсудим работу?</h2>
+<p data-en="Looking for a full-time remote role that allows working from abroad.">Ищу работу на полный день с возможностью работать удалённо из-за рубежа.</p>
+<div class="links"><a class="cv" download href="Bulat-PM-ru.pdf" data-en="Contact details in CV · PDF ↓">Контакты в резюме · PDF ↓</a><a href="#top" data-en="Back to top ↑">Наверх ↑</a></div></div></footer>
+</body></html>
+
+

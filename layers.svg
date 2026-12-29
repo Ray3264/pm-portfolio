@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 440">
+<defs>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1" fill="#cac7bd"/></pattern>
+<g id="layer" stroke="#1b1b19" stroke-width="2.4" stroke-linejoin="round">
+<path fill="#1b1b19" d="M60 138v21l180 90 180-90v-21z"/>
+<path fill="currentColor" d="M60 138v21l180 90v-21z"/>
+<path fill="currentColor" d="M60 138 240 48l180 90-180 90z"/></g>
+</defs>
+<rect width="480" height="440" fill="url(#grid)"/>
+<path d="M60 141v170m360-170v170M240 48v360" stroke="#222" stroke-dasharray="4 5"/>
+<use href="#layer" y="156" color="#f8f6ef"/>
+<use href="#layer" y="78" color="#f8f6ef"/>
+<g transform="matrix(1 .5 -1 .5 240 126)" stroke="#222" fill="none" stroke-width="2"><path d="M0 60H180M0 120H180M60 0V180M120 0V180"/></g>
+<use href="#layer" color="#ff5825"/>
+<g transform="matrix(1 .5 -1 .5 240 48)" fill="#191a18">
+<rect x="38" y="38" width="77" height="22" rx="11"/><rect x="69" y="79" width="77" height="22" rx="11"/><rect x="38" y="120" width="55" height="22" rx="11"/><circle cx="135" cy="131" r="11" fill="#fff9ee"/></g>
+<path stroke="#222" stroke-width="2" d="M42 60h20m-10-10v20M396 363h20m-10-10v20M388 46h14m-7-7v14"/>
+</svg>
